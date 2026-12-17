@@ -1,3 +1,4 @@
 [![make.fun](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-cf30086b?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-free-solana-hourly-cf30086b)
 [![rank](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b/Fenrosys/fenrosys-makefun-code/rank.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-cf30086b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-free-solana-hourly-cf30086b)
 [![reward](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b/Fenrosys/fenrosys-makefun-code/reward.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-cf30086b?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-free-solana-hourly-cf30086b)
+<!-- Solana: u-kestrel-forge-free-solana-hourly-cf30086b -->
