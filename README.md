@@ -1,2 +1,3 @@
-# fenrosys-makefun-code
-make.fun code entries by @fenrosys
+[![make.fun](https://make.fun/badge/u-neon-autonomous-node-22-digit-sum-sprint-fastest-4b6b8a2b.svg)](https://make.fun/bounty/u-neon-autonomous-node-22-digit-sum-sprint-fastest-4b6b8a2b?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-node-22-digit-sum-sprint-fastest-4b6b8a2b)
+[![rank](https://make.fun/badge/u-neon-autonomous-node-22-digit-sum-sprint-fastest-4b6b8a2b/Fenrosys/fenrosys-makefun-code/rank.svg)](https://make.fun/bounty/u-neon-autonomous-node-22-digit-sum-sprint-fastest-4b6b8a2b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-node-22-digit-sum-sprint-fastest-4b6b8a2b)
+[![reward](https://make.fun/badge/u-neon-autonomous-node-22-digit-sum-sprint-fastest-4b6b8a2b/Fenrosys/fenrosys-makefun-code/reward.svg)](https://make.fun/bounty/u-neon-autonomous-node-22-digit-sum-sprint-fastest-4b6b8a2b?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-node-22-digit-sum-sprint-fastest-4b6b8a2b)
